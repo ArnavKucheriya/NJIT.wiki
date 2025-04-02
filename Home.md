@@ -1,10 +1,10 @@
 # NJIT Coursework Repository
 
-Welcome to the **NJIT Coursework Repository**! This collection showcases the academic journey in Computer Science at the New Jersey Institute of Technology (NJIT). Please note that this is an **ongoing project**, with continuous updates and additions reflecting current coursework and projects.
+Welcome to the **NJIT Coursework Repository**! This collection showcases the academic coursework in Computer Science at the New Jersey Institute of Technology (NJIT). Please note that this is an **ongoing project**, with continuous updates and additions reflecting current coursework and projects.
 
 ## Repository Overview
 
-This repository is structured to mirror the diverse courses undertaken at NJIT. Each directory corresponds to a specific course, containing relevant materials, assignments, and projects. As the academic journey progresses, new courses and materials will be added.
+This repository is an archive of the coursework undertaken at NJIT. Each directory corresponds to a specific course, containing relevant materials, assignments, and projects. 
 
 ## Course List
 
